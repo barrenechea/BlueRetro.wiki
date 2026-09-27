@@ -140,7 +140,7 @@ The default mapping for the restricted function last button
 * D-pad Up -> Factory Reset
 * D-pad Down -> Disable BlueRetro (Deep sleep)
 
-These default can be modified via the [advance config mapping section](BlueRetro-BLE-Web-Config-User-Manual#24---mapping-config).\
+These default can be modified via the [advance config mapping section](Web-Config-Mapping-Config).\
 Those mapping are generaly located at the end of the mapping list.\
 Simply change the source button to alter the mapping of a base, common function or restricted function button.
 
@@ -165,8 +165,7 @@ An universal version with system auto detection is provided in addition to syste
 3. Via PC Chrome update should take around 5 minutes, with Android Chrome it will take around 45 minutes (!!!).
 4. Wait for BlueRetro LED to start flashing before closing browser page.
 
-See [OTA FW Update section](BlueRetro-BLE-Web-Config-User-Manual#5---ota-fw-update-page)
-of the Web config manual for a video example.
+See [OTA FW Update](Web-Config-OTA-FW-Update) in the Web config manual for a video example.
 
 ## 8.2 - Via USB serial
 
