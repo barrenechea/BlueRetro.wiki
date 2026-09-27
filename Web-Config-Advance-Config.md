@@ -10,10 +10,10 @@ The Advance config page is where you configure what BlueRetro emulates and how e
 In this example the button X & B from an Xbox One controller are remapped to their name equivalent
 on a GameCube controller. (The default mapping is base on equivalent positioning)
 
-![](img/web/button_mapping.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/button_mapping.gif"><img alt="Remapping X and B" src="img/web/light/button_mapping.gif" width="1064"></picture>
 
 ## Example enable rumble
 
 In this example the player 1 rumble is enabled.
 
-![](img/web/enable_rumble.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/enable_rumble.gif"><img alt="Enabling rumble on output 1" src="img/web/light/enable_rumble.gif" width="1064"></picture>

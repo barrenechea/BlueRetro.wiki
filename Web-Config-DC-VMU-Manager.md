@@ -21,5 +21,7 @@ any controller via the advance config [output config](Web-Config-Output-Config) 
 It's possible to assign that single VMU to all controllers but that is likely
 to create data corruption. DO SO AT YOUR OWN RISK.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/dc_vmu.png"><img alt="DC VMU manager" src="img/web/light/dc_vmu.png" width="1064"></picture>
+
 * **Read**: This let you download a dump of the adapter VMU.
 * **Write**: This will write the selected BIN file into the adapter VMU.

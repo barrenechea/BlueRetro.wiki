@@ -15,11 +15,11 @@ BlueRetro version v25.01 and up only.
 * Click the `Connect BlueRetro` button to open a Bluetooth device pairing menu.
 * Select your BlueRetro adapter from the device list and click `Pair` to access the configuration menu.
 * If you have used the virtual memory card feature, make sure to disable it by setting `Accessories` to **None** and clicking `Save` under the `Output config` section.\
-![](img/web/advance_output_none.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_output.png"><img alt="Output config with Accessories set to None" src="img/web/light/advance_output.png" width="1040"></picture>
 * In the Global config section, change `Memory Card Bank` to **Debug mode** and click `Save`.
 * Power cycle the adapter, and **debug mode** will be enabled.
 
-![](img/enable_debug_mode.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/enable_debug_mode.png"><img alt="Memory Card Bank set to Debug mode" src="img/web/light/enable_debug_mode.png" width="1040"></picture>
 
 **Note**: If the Bluetooth device pairing menu does not open and you are using a Chromium-based browser, open a new browser tab and enter chrome://flags, search for "Web Bluetooth API", and set the option to Enabled.
 
@@ -45,7 +45,7 @@ BlueRetro version v25.01 and up only.
 * Click the `Download debug trace` button to start downloading the debug trace.
 * The browser will automatically download a file named `br_debug_trace.bin` once the progress bar reaches 100%.
 
-![](img/download_debug_trace.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/debug.png"><img alt="Debug trace page" src="img/web/light/debug.png" width="1064"></picture>
 
 ## Step 4 - Zip & Upload debug trace
 
@@ -63,6 +63,6 @@ BlueRetro version v25.01 and up only.
 * Click the `Connect BlueRetro` button to open a Bluetooth device pairing menu.
 * Select your BlueRetro adapter from the device list and click `Pair` to access the configuration menu.
 * If you have used the virtual memory card feature, make sure to reenable it by setting `Accessories` back from **None** to previous setting.\
-![](img/web/advance_output_none.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_output.png"><img alt="Output config with Accessories set to None" src="img/web/light/advance_output.png" width="1040"></picture>
 * In the Global config section, change `Memory Card Bank` to previously used bank and click `Save`.
 * Power cycle the adapter, and **debug mode** will be disabled.

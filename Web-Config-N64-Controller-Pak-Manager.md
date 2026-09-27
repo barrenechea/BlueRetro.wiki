@@ -17,7 +17,7 @@ interface or by using a game that support doing so.
 Since the BlueRetro memory card module support up to 128KB it's possible to emulated a total
 of 4 controller pak banks simultaneously.
 
-![](img/web/n64_ctrlpak.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/n64_ctrlpak.png"><img alt="N64 controller pak manager" src="img/web/light/n64_ctrlpak.png" width="1064"></picture>
 
 Select one of the 4 controller pak bank via the dropbox. By default Bank 1 is selected.
 

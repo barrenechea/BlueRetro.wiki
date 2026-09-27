@@ -16,16 +16,16 @@ for GameID.**
    disconnect every bluetooth device from BlueRetro.
 2. Connect to either the Advance config or Presets page at https://blueretro.barrenechea.cl/
 3. Once connected the current active Game name will be displayed:\
-   ![](img/web/advance_switch_gameid.png)
+   <picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_cfg_global.png"><img alt="Config selection with the Global config active" src="img/web/light/advance_cfg_global.png" width="1064"></picture>
 4. Click on Switch to GameID button
 5. Now every times this game is active this config will be loaded automatically and any change
    will be saved in that file.\
-   ![](img/web/advance_switch_global.png)
+   <picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_cfg_gameid.png"><img alt="Config selection with the GameID config active" src="img/web/light/advance_cfg_gameid.png" width="1064"></picture>
 
 ## Per console type config
 For the universal version of BlueRetro the GameID framework can be reused to save different default
 config for different system. Simply boot BlueRetro on the system you want to set a new default and
 follow the same instruction as above.
 
-The game name will be undefined but the GameID will be the console name.
-![](img/web/advance_persys.png)
+No game name is shown, only the GameID, which is the console name (PS2 in this example).
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_cfg_global.png"><img alt="Per console GameID shown in the connection panel" src="img/web/light/advance_cfg_global.png" width="1064"></picture>

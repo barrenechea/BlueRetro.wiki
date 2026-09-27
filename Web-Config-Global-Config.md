@@ -1,6 +1,6 @@
 Change to the Global config require to reboot the BlueRetro device to take effect.
 
-![](img/web/advance_global.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_global.png"><img alt="Global config" src="img/web/light/advance_global.png" width="1040"></picture>
 
 * **System**: (Default: Auto) This option let you override the system type BlueRetro emulate
   controller for.

@@ -7,7 +7,7 @@ feature.
 
 ## Mapping Config
 
-![](img/web/presets.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/presets.png"><img alt="Presets page" src="img/web/light/presets.png" width="1064"></picture>
 
 The first dropbox let you select which Bluetooth device the preset is going to be applied to.\
 The third dropbox let you select a preset.
@@ -20,4 +20,4 @@ save each separately.
 
 ## Example preset load
 
-![](img/web/load_preset.gif)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/load_preset.gif"><img alt="Loading a preset" src="img/web/light/load_preset.gif" width="1064"></picture>

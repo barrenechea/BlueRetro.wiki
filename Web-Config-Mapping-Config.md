@@ -6,7 +6,7 @@ you translate the default BlueRetro labels in something more meaningful. It help
 The **Select Bluetooth device** dropbox let you select the active Bluetooth input for which the
 setting will be saved to. You need to save for each modified device mapping setting.
 
-![](img/web/advance_mapping.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_mapping.png"><img alt="Mapping config" src="img/web/light/advance_mapping.png" width="1040"></picture>
 
 For each mapping you can configure various options which might or not be used base on what the source and destination end up to be a button or an axis and vice versa.
 
@@ -32,7 +32,7 @@ For each mapping you can configure various options which might or not be used ba
 BlueRetro turbo feature is probably one of the most over-engineered one around. You got 50 possible
 options. Not only you can choose the rate but you can also select the duty cycle.
 
-![](img/web/advance_turbo.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/web/dark/advance_turbo.png"><img alt="Turbo options" src="img/web/light/advance_turbo.png" width="380"></picture>
 
 The rate is base on the console controller polling rate which is most of the time 60hz.
 Using for example "1/2 frames" give a button pulsing at 30Hz, one frame it's pressed and it's
