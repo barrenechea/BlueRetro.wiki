@@ -33,19 +33,23 @@ Web Bluetooth API to connect localy to your BlueRetro device over Bluetooth
 Low Energy (BLE). Nothing need to be installed beside having a Google Chrome
 based browser.
 
-* [Advance config](https://blueretro.io/advance.html): The main configuration page were
+* [Advance config](https://blueretro.barrenechea.cl/advance): The main configuration page were
   you can configure what type of accessories BlueRetro will emulate and define custom
   axes/buttons mapping for each player.
-* [Presets config](https://blueretro.io/presets.html): This page allow to load predefined
+* [Presets config](https://blueretro.barrenechea.cl/presets): This page allow to load predefined
   controller axes/buttons mapping.
-* [System manager](https://blueretro.io/system.html): This page let you reboot, put to
+* [System manager](https://blueretro.barrenechea.cl/system): This page let you reboot, put to
   sleep or factory reset your BlueRetro device.
-* [OTA FW update](https://blueretro.io/ota.html): This page let you update your BlueRetro
+* [OTA FW update](https://blueretro.barrenechea.cl/ota): This page let you update your BlueRetro
   device firmware wirelessly.
-* [Files Manager](https://blueretro.io/files.html): This page let you delete files from
+* [Files Manager](https://blueretro.barrenechea.cl/files): This page let you delete files from
   the BlueRetro file system.
-* [N64 controller pak manager](https://blueretro.io/n64_ctrlpak.html): This page let you
+* [N64 controller pak manager](https://blueretro.barrenechea.cl/n64_ctrlpak): This page let you
   manage N64 controller pak data.
+* [DC VMU manager](https://blueretro.barrenechea.cl/dc_vmu): This page let you read and write
+  the emulated Dreamcast VMU data.
+* [Debug trace](https://blueretro.barrenechea.cl/debug): This page let you download a debug
+  trace to attach to a bug report. See [Getting BlueRetro Debug Trace](Debug-trace).
 
 # 2 - Advance config page
 
@@ -67,7 +71,7 @@ for GameID.**
 
 1. Using a loader that support GameId (Xstation, EverDrive, Swiss-GC) start the game than
    disconnect every bluetooth device from BlueRetro.
-2. Connect to either the Advance config or Presets page at https://blueretro.io/
+2. Connect to either the Advance config or Presets page at https://blueretro.barrenechea.cl/
 3. Once connected the current active Game name will be displayed:\
    ![](img/web/advance_switch_gameid.png)
 4. Click on Switch to GameID button

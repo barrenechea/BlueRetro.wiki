@@ -11,7 +11,7 @@ The **debug mode** reuses the RAM normally reserved for the virtual memory card 
 Only Chromium-based browser are supported (ex: Google Chrome).\
 BlueRetro version v25.01 and up only.
 
-* Visit [blueretro.io](https://blueretro.io/) and click `BlueRetro Advance config`.
+* Open the [Advance Config](https://blueretro.barrenechea.cl/advance) page.
 * Click the `Connect BlueRetro` button to open a Bluetooth device pairing menu.
 * Select your BlueRetro adapter from the device list and click `Pair` to access the configuration menu.
 * If you have used the virtual memory card feature, make sure to disable it by setting `Accessories` to **None** and clicking `Save` under the `Output config` section.\
@@ -39,7 +39,7 @@ BlueRetro version v25.01 and up only.
 
 ## Step 3 - Download debug trace
 
-* Visit [blueretro.io](https://blueretro.io/) and click `BlueRetro Debug`.
+* Open the [Debug Trace](https://blueretro.barrenechea.cl/debug) page.
 * Click the `Connect BlueRetro` button to open a Bluetooth device pairing menu.
 * Select your BlueRetro adapter from the device list and click `Pair` to access the debug menu.
 * Click the `Download debug trace` button to start downloading the debug trace.
@@ -54,12 +54,12 @@ BlueRetro version v25.01 and up only.
   * Windows 11: Compress to ZIP file.
   * macOS: Compress "br_debug_trace.bin".
   * KDE Plasma: Compress -> Here as "br_debug_trace.bin.zip".
-* Upload the zip file to a new or existing [Github issue](https://github.com/darthcloud/BlueRetro/issues).\
+* Upload the zip file to a new or existing [Github issue](https://github.com/barrenechea/BlueRetro/issues).\
 ![](img/github_upload.png)
 
 ## Step 5 - Disable debug mode
 
-* Visit [blueretro.io](https://blueretro.io/) and click `BlueRetro Advance config`.
+* Open the [Advance Config](https://blueretro.barrenechea.cl/advance) page.
 * Click the `Connect BlueRetro` button to open a Bluetooth device pairing menu.
 * Select your BlueRetro adapter from the device list and click `Pair` to access the configuration menu.
 * If you have used the virtual memory card feature, make sure to reenable it by setting `Accessories` back from **None** to previous setting.\

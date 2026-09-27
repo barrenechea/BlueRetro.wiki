@@ -50,7 +50,7 @@ either use a hot air rework station or use chip quick to desolder with iron the 
 * (Optional) Remove TRS audio connector
 
 ### Step 2: Programming SEA board
-1. Download latest [BlueRetro firmware](https://github.com/darthcloud/BlueRetro/releases) and unzip.
+1. Download latest [BlueRetro firmware](https://github.com/barrenechea/BlueRetro/releases) and unzip.
    Download latest [GBAHD bin for BlueRetro](https://github.com/darthcloud/gbaHD/releases).
    Download the [ESP32 Flash Download Tools](https://www.espressif.com/en/support/download/other-tools) and unzip.
 2. Connect SEA board with USB and execute flash_download_tool_x.y.z.exe

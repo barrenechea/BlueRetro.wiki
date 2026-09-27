@@ -27,8 +27,6 @@
 * [10 - RetroFighters Warrior Adapter Pairing Guide](#10---retrofighters-warrior-adapter-pairing-guide)
 * [11 - RetroFighters Brawler64 Bluetooth Pairing Guide](#11---retrofighters-brawler64-bluetooth-pairing-guide)
   * [11.1 - First pairing](#111---first-pairing)
-    * [11.1.1 - Switch Mode](#1111---switch-mode)
-    * [11.1.2 - Xinput Mode](#1112---xinput-mode)
   * [11.2 - Reconnect](#112---reconnect)
 * [12 - Exlene GameCube Pairing Guide](#12---exlene-gamecube-pairing-guide)
 * [13 - Hyperkin Admiral Pairing Guide](#13---hyperkin-admiral-pairing-guide)
@@ -82,20 +80,20 @@ while the joysticks and triggers are left to their neutral position so that Blue
 | Microsoft Xbox Adaptive            | 1836           | BT           | Xbox One S / X\|S     | Default Gamepad                      | [4](#4---xbox-pairing-guide)                                                                                       |
 | Microsoft Xbox One S               | 1708           | BT           | Xbox One S / X\|S     | Default Gamepad                      | [4](#4---xbox-pairing-guide)                                                                                       |
 | Microsoft Xbox Series X\|S         | 1954           | BT           | Xbox One S / X\|S     | Default Gamepad                      | [4](#4---xbox-pairing-guide)                                                                                       |
-| Nintendo Switch Famicom & NES      | HAC-033-036    | Switch       | Switch NES            | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
+| Nintendo Switch Famicom & NES      | HAC-033-036    | Switch       | Switch NES            | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
 | Nintendo Switch Joycon (Dual)      | HAC-015-016    | Switch       | Switch Joycon         | **Switch Left/Right Joycon Upright** | [6.3](#63---dual-joycon-pairing-guide)                                                                             |
-| Nintendo Switch Joycon (Single)    | HAC-015-016    | Switch       | Switch Joycon         | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
-| Nintendo Switch MD & Genesis 3btns | HAC-045        | Switch       | Switch MD / Genesis   | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
-| Nintendo Switch Mega Drive 6btns   | HAC-046        | Switch       | Switch MD / Genesis   | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
-| Nintendo Switch N64                | HAC-043        | Switch       | Switch N64            | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
-| Nintendo Switch Pro                | HAC-013        | Switch       | WiiU / Switch Pro     | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
-| Nintendo Switch SFC & SNES         | HAC-042        | Switch       | Switch SNES           | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
+| Nintendo Switch Joycon (Single)    | HAC-015-016    | Switch       | Switch Joycon         | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
+| Nintendo Switch MD & Genesis 3btns | HAC-045        | Switch       | Switch MD / Genesis   | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
+| Nintendo Switch Mega Drive 6btns   | HAC-046        | Switch       | Switch MD / Genesis   | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
+| Nintendo Switch N64                | HAC-043        | Switch       | Switch N64            | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
+| Nintendo Switch Pro                | HAC-013        | Switch       | WiiU / Switch Pro     | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
+| Nintendo Switch SFC & SNES         | HAC-042        | Switch       | Switch SNES           | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
 | Nintendo Wiimote                   | RVL-036        | Wii          | Wiimote               | Default Gamepad                      | [5](#5---wii--wiiu-pro-pairing-guide)                                                                              |
 | Nintendo Wiimote + Classic         | RVL-005        | Wii          | Wiimote + Classic     | Default Gamepad                      | [5](#5---wii--wiiu-pro-pairing-guide)                                                                              |
 | Nintendo Wiimote + Classic Pro     | RVL-005 (-02)  | Wii          | Wiimote + Classic Pro | Default Gamepad                      | [5](#5---wii--wiiu-pro-pairing-guide)                                                                              |
 | Nintendo Wiimote + Nunchuck        | RVL-004        | Wii          | Wiimote + Nunchuck    | Default Gamepad                      | [5](#5---wii--wiiu-pro-pairing-guide)                                                                              |
 | Nintendo WiiU Pro                  | WUP-005        | Wii          | WiiU / Switch Pro     | Default Gamepad                      | [5](#5---wii--wiiu-pro-pairing-guide) [Press -](BlueRetro-System-Specific-User-Manual#special-buttons-functions-8) |
-| PowerA GameCube                    | 1511638-01     | Switch       | WiiU / Switch Pro     | Default Gamepad                      | [6](#6---switch-pro--joycon-pairing-guide)                                                                         |
+| PowerA GameCube                    | 1511638-01     | Switch       | WiiU / Switch Pro     | Default Gamepad                      | [6](#6---switch-pairing-guide)                                                                                     |
 | Retro-Bit SEGA Saturn Bluetooth    |                | Xinput       | Saturn                | Default Gamepad                      | [8](#8---retro-bit-pairing-guide)                                                                                  |
 | Retro Fighters Brawler64 Bluetooth |                | Switch       | Switch N64            | Default Gamepad                      | [11](#11---retrofighters-brawler64-bluetooth-pairing-guide)                                                        |
 | Retro Fighters Warrior Adapter     |                | Xinput       | Game Cube             | Default Gamepad                      | [10](#10---retrofighters-warrior-adapter-pairing-guide)                                                            |
@@ -132,7 +130,7 @@ This is only needed for older BT keyboard, BT 4.0+ (LE) will not ask for a pin.
 1. Download and install [Sixaxis Pair Tool](https://sixaxispairtool.en.lo4d.com/windows#:~:text=The%20Sixaxis%20Pair%20Tool%20is,games%20with%20your%20PS3%20controller.)
 2. Determine BlueRetro MAC address
 
-- Open https://blueretro.io/ in a chrome web browser (desktop/android).
+- Open https://blueretro.barrenechea.cl/ in a chrome web browser (desktop/android).
 - Navigate to "BlueRetro System Manager".
 - Click on "Connect BlueRetro".
 - Pair your device.
@@ -171,7 +169,7 @@ This is only needed for older BT keyboard, BT 4.0+ (LE) will not ask for a pin.
 
 3. Determine BlueRetro MAC address
 
-- Open https://blueretro.io/ in a chrome web browser (desktop/android)
+- Open https://blueretro.barrenechea.cl/ in a chrome web browser (desktop/android)
 - Navigate to "BlueRetro System Manager"
 - Click on "Connect BlueRetro"
 - Pair your device
@@ -247,7 +245,7 @@ Update firmware via the [Xbox accessories Win10 app](https://apps.microsoft.com/
 
 ## 6.3 - Dual Joycon Pairing Guide
 
-1. Go to https://blueretro.io/presets.html and connect to your BlueRetro.
+1. Go to https://blueretro.barrenechea.cl/presets and connect to your BlueRetro.
 2. First select output 1 and select "Switch Left Joycon Upright" click save, wait for green text to appear.\
    <img width="281" alt="chrome_CosPbgOsVu" src="https://user-images.githubusercontent.com/3744056/180513746-d27d6cda-9b59-4c58-8875-885ec6b73f68.png">
 3. Then select output 2 and select "Switch Right Joycon Upright" click save, wait for green text to appear.\

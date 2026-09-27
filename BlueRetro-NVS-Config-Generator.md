@@ -48,4 +48,4 @@ The changes are uploaded via an additional binary file using the Flash Download 
 1. Upload **nvs.bin** to the ESP32 at address **0x9000**.\
    ![](img/nvs/flash.png)
 
-See [Flashing firmware Windows 10](https://github.com/darthcloud/BlueRetro/wiki/Flashing-firmware-Windows-10) for more detail.
+See [Flashing firmware Windows 10](Flashing-firmware-Windows-10) for more detail.

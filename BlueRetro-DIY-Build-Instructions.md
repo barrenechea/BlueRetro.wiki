@@ -5,21 +5,21 @@
 ## Build instructions
 
 1. Flash BlueRetro firmware on ESP32.\
-See https://github.com/darthcloud/BlueRetro/wiki#82---via-usb-serial
+See [Updating firmware via USB serial](Home#82---via-usb-serial)
 
 3. Install DB25 connector (or direct console plug).\
 https://github.com/darthcloud/BlueRetroHW/blob/master/DIY/BlueRetroDIY.pdf
 
 4. Build target system cable adapter (or use as reference for direct console plug).\
-https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions
+See [BlueRetro Cables Build Instructions](BlueRetro-Cables-Build-Instructions)
 
 5. (Optional) Power on system and connect via Web Bluetooth to configure adapter.\
    The config mode is only available if no controller is connected. \
-https://blueretro.io
+https://blueretro.barrenechea.cl
 
 6. BlueRetro is always in pairing mode if no controller connected.\
    Pair via inquiry first (SYNC or pairing mode), on subsequent connection you can simply page (button press or power on button).\
-   See guide for more specific instruction: [Pairing Guide](https://github.com/darthcloud/BlueRetro/wiki/Controller-pairing-guide)
+   See guide for more specific instruction: [Pairing Guide](Controller-pairing-guide)
 
 7. (Optional) Wire IO17 as follow to get Bluetooth pairing mode status and error notification:
    ![](img/led_io17.png)

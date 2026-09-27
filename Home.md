@@ -65,7 +65,7 @@ See this list & guide for more specific instruction for each controller type:\
 
 # 4 - Web config
 
-Power on system and connect via Web Bluetooth at https://blueretro.io to configure adapter.\
+Power on system and connect via Web Bluetooth at https://blueretro.barrenechea.cl to configure adapter.\
 **The config mode is only available if no controller is connected.** \
 **Supported only in Desktop or Android Chrome**
 
@@ -140,7 +140,7 @@ The default mapping for the restricted function last button
 * D-pad Up -> Factory Reset
 * D-pad Down -> Disable BlueRetro (Deep sleep)
 
-These default can be modified via the [advance config mapping section](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-BLE-Web-Config-User-Manual#24---mapping-config).\
+These default can be modified via the [advance config mapping section](BlueRetro-BLE-Web-Config-User-Manual#24---mapping-config).\
 Those mapping are generaly located at the end of the mapping list.\
 Simply change the source button to alter the mapping of a base, common function or restricted function button.
 
@@ -155,17 +155,17 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 
 # 8 - Updating firmware
 
-Download latest binary as indicated on the [GitHub release page](https://github.com/darthcloud/BlueRetro/releases).\
+Download latest binary as indicated on the [GitHub release page](https://github.com/barrenechea/BlueRetro/releases).\
 An universal version with system auto detection is provided in addition to system hard-coded versions.
 
 ## 8.1 - Via Web-Bluetooth interface (OTA FW update)
 
-1. Go to https://blueretro.io/ota.html and connect to your BlueRetro adapter (make sure it's powered on and no controller connected).
+1. Go to https://blueretro.barrenechea.cl/ota and connect to your BlueRetro adapter (make sure it's powered on and no controller connected).
 2. Select the BlueRetro\*.bin you want, then click Update Firmware button.
 3. Via PC Chrome update should take around 5 minutes, with Android Chrome it will take around 45 minutes (!!!).
 4. Wait for BlueRetro LED to start flashing before closing browser page.
 
-See [OTA FW Update section](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-BLE-Web-Config-User-Manual#5---ota-fw-update-page)
+See [OTA FW Update section](BlueRetro-BLE-Web-Config-User-Manual#5---ota-fw-update-page)
 of the Web config manual for a video example.
 
 ## 8.2 - Via USB serial
@@ -178,7 +178,7 @@ of the Web config manual for a video example.
 2. Extract BlueRetro Firmware zip archive.
 
 3. Download BlueRetro flash script:\
-   `wget https://github.com/darthcloud/BlueRetro/raw/refs/heads/master/tools/flash_blueretro.py`
+   `wget https://github.com/barrenechea/BlueRetro/raw/refs/heads/main/tools/flash_blueretro.py`
 
 4. Connect BlueRetro to PC with USB cable.
 
@@ -190,7 +190,7 @@ of the Web config manual for a video example.
 https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/establish-serial-connection.html
 
 ### Windows
-[Flashing firmware Windows 10](https://github.com/darthcloud/BlueRetro/wiki/Flashing-firmware-Windows-10)
+[Flashing firmware Windows 10](Flashing-firmware-Windows-10)
 
 # 9 - BlueRetro debugging
 
@@ -203,8 +203,8 @@ Less usefull methods:
 
 # 10 - BlueRetro development
 
-All information regarding setting up a development environment and building for BlueRetro is located in the root repo:\
-https://github.com/darthcloud/BlueRetroRoot
+BlueRetro is built with GitHub Actions using the official ESP-IDF Docker image, the IDF version is set in the workflow:\
+https://github.com/barrenechea/BlueRetro/blob/main/.github/workflows/build.yml
 
 # 11 - BlueRetro Manufactoring Tools
 
